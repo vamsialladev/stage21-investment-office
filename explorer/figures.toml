@@ -1,0 +1,216 @@
+# Every headline figure in the Results Explorer, with the saved file and field it is read from.
+# `expect` is the published value. The app shows the stored one, and a test fails if they differ.
+# Fictional company. The 50 proposals, their scores and every dollar are made up. No saving is verified.
+
+[groups]
+answer = "Answer"
+cut = "The cut"
+price = "What the rule costs"
+pilot = "Hotel pilot"
+use = "Use"
+later = "Later years"
+stress = "Stress cases"
+
+[[figure]]
+id = "funded-after"
+group = "answer"
+label = "Funded after the cut"
+file = "reports/stage-21/portfolio.json"
+fields = ["after.count.funded", "len(after.rows)"]
+show = "{} of {}"
+expect = "30 of 50"
+note = "$34,950,000 of $35,000,000. All 50 proposals are made up."
+
+[[figure]]
+id = "rule-price"
+group = "answer"
+label = "Below the best list by value"
+file = "reports/stage-21/portfolio.json"
+fields = ["best_by_value.npv_change_minor"]
+fmt = "usd"
+expect = "$6,414,731"
+result = "HOLD"
+note = "Over five years. The rule goes by points, and value is only part of the points."
+
+[[figure]]
+id = "pilot-return"
+group = "answer"
+label = "Hotel pilot, first year"
+file = "reports/stage-21/pilot.json"
+fields = ["bridge.roi_bp"]
+fmt = "bp"
+expect = "-44%"
+result = "FAIL"
+note = "If 20% of the time saved becomes cash."
+
+[[figure]]
+id = "verified"
+group = "answer"
+label = "Cash that Finance has seen"
+file = "reports/stage-21/pilot.json"
+fields = ["bridge.verified"]
+expect = "not verified yet"
+result = "HOLD"
+note = "No invoice, statement or payroll record. So no saving is claimed."
+
+[[figure]]
+id = "funded-before"
+group = "cut"
+label = "Funded with $50,000,000"
+file = "reports/stage-21/portfolio.json"
+fields = ["before.count.funded", "len(before.rows)"]
+show = "{} of {}"
+expect = "37 of 50"
+
+[[figure]]
+id = "loses"
+group = "cut"
+label = "Proposals that lose their money"
+file = "reports/stage-21/portfolio.json"
+fields = ["len(after.loses)"]
+expect = "7"
+note = "One is blocked, one is cancelled and five are deferred. Each has a reason."
+
+[[figure]]
+id = "forecasting"
+group = "cut"
+label = "Place of Group forecasting, which loses all the same"
+file = "reports/stage-21/portfolio.json"
+fields = ["other_weights.0.place_of_P-06"]
+expect = "3"
+result = "HOLD"
+note = "It needs the shared data platform, which got no money."
+
+[[figure]]
+id = "value-after"
+group = "cut"
+label = "Value over five years, before and after"
+file = "reports/stage-21/portfolio.json"
+fields = ["before.npv_minor", "after.npv_minor"]
+fmt = "usd"
+show = "{} and {}"
+expect = "$33,313,153 and $22,961,091"
+note = "At 10% a year. From made-up benefits."
+
+[[figure]]
+id = "platform-first"
+group = "price"
+label = "More value if the platform and the forecast go first"
+file = "reports/stage-21/portfolio.json"
+fields = ["platform_first.npv_change_minor"]
+fmt = "usd"
+expect = "$3,445,633"
+note = "Eight others would stop. The committee can choose it, with a reason."
+
+[[figure]]
+id = "without-platform"
+group = "price"
+label = "More value in the best list without those two"
+file = "reports/stage-21/portfolio.json"
+fields = ["best_without_platform.npv_change_minor"]
+fmt = "usd"
+expect = "$3,251,583"
+
+[[figure]]
+id = "price-rise"
+group = "price"
+label = "The AI vendor's price rise, a year"
+file = "reports/stage-21/portfolio.json"
+fields = ["price_rise.a_year_minor"]
+fmt = "usd"
+expect = "$170,100"
+note = "One entry of Stage 27, FIN-270006, counted once. The same proposals stay funded."
+
+[[figure]]
+id = "hours"
+group = "pilot"
+label = "Hours that the assistant frees a year"
+file = "reports/stage-21/pilot.json"
+fields = ["bridge.hours"]
+expect = "440,000"
+note = "People, days and minutes are inputs."
+
+[[figure]]
+id = "time-value"
+group = "pilot"
+label = "Value of that time"
+file = "reports/stage-21/pilot.json"
+fields = ["bridge.time_value_minor"]
+fmt = "usd"
+expect = "$15,400,000"
+note = "Time, not cash. It is never added to the cash."
+
+[[figure]]
+id = "cash-cost"
+group = "pilot"
+label = "Modelled cash, and the cost of the pilot"
+file = "reports/stage-21/pilot.json"
+fields = ["bridge.modelled_cash_minor", "bridge.cost_minor"]
+fmt = "usd"
+show = "{} and {}"
+expect = "$3,080,000 and $5,500,000"
+result = "FAIL"
+note = "A model, not a saving."
+
+[[figure]]
+id = "monthly"
+group = "pilot"
+label = "Return with our own monthly counts"
+file = "reports/stage-21/pilot.json"
+fields = ["with_monthly_counts.roi_bp"]
+fmt = "bp"
+expect = "-66.87%"
+result = "FAIL"
+note = "Use grows slowly, so the plan is generous. Even if half of the time became cash, it would be -17.17%."
+
+[[figure]]
+id = "claim"
+group = "pilot"
+label = "A sponsor's claim, and the part supported as cash"
+file = "reports/stage-21/pilot.json"
+fields = ["claim.claimed_minor", "claim.cash_minor"]
+fmt = "usd"
+show = "{} and {}"
+expect = "$15,000,000 and $2,000,000"
+result = "FAIL"
+note = "The rest goes back to the sponsor."
+
+[[figure]]
+id = "lowest-use"
+group = "use"
+label = "Below this share of users the pilot cannot pay for itself in a year"
+file = "reports/stage-21/pilot.json"
+fields = ["lowest_use_bp"]
+fmt = "bp"
+expect = "21.43%"
+
+[[figure]]
+id = "at-30"
+group = "use"
+label = "Return if 30% use it instead of 60%"
+file = "reports/stage-21/adoption.json"
+fields = ["at_30_percent.roi_bp"]
+fmt = "bp"
+expect = "-72%"
+result = "FAIL"
+
+[[figure]]
+id = "year-two"
+group = "later"
+label = "Waiting proposals that could start in year 2"
+file = "reports/stage-21/roadmap.json"
+fields = ["len(years.1.starts)"]
+expect = "19"
+note = "If the ceiling and the prices stay the same. A planning picture, not a promise."
+
+[[figure]]
+id = "scenarios"
+group = "stress"
+label = "Stress cases that went as expected"
+file = "reports/stage-21/scenarios_observed.json"
+fields = ["passed", "total"]
+show = "{} of {}"
+expect = "3 of 3"
+result = "PASS"
+note = "The same author wrote the rules and the expected answers."
+label_if_none = "synthetic · measured"
