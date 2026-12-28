@@ -57,28 +57,28 @@ like a mistake, so the answer lists each entry it skipped and the reason. Time, 
 ## Stage 21, transformation and investment
 
 The owner approved the plan on 2026-12-25. An AI coding assistant (Claude Code) made the choices below while building. They and the four recommendations, DEC-210001 to DEC-210004, are
-**drafted by AI, pending Vamsi's review**.
+**drafted by AI and approved by Vamsi on 2026-12-27**.
 
-**D-116. The rule goes down a ranking. It does not look for the highest value.** *(Drafted by AI, pending Vamsi's review.)* People can check a ranking by hand. It has a price: after the cut, the best list by value would be worth $6,414,731 more, and
+**D-116. The rule goes down a ranking. It does not look for the highest value.** *(Approved by Vamsi on 2026-12-27.)* People can check a ranking by hand. It has a price: after the cut, the best list by value would be worth $6,414,731 more, and
 funding P-07 and P-06 first is $3,445,633 of that. The page, the roadmap and DEC-210002 say so.
 
-**D-117. Eight proposals were chosen by the author and marked.** *(Drafted by AI, pending Vamsi's review.)* The other 42 come from a fixed random seed. Without the eight the cut would have nothing to show, so the result is a test of the rule and no finding.
+**D-117. Eight proposals were chosen by the author and marked.** *(Approved by Vamsi on 2026-12-27.)* The other 42 come from a fixed random seed. Without the eight the cut would have nothing to show, so the result is a test of the rule and no finding.
 
-**D-118. A blocked proposal gives its money back.** *(Drafted by AI, pending Vamsi's review.)* The list is then worked out again without it, because the money may pay for its prerequisite. If it does, the blocked one is next in line. When too little is left for it, the reason says that, and not that the prerequisite got nothing.
+**D-118. A blocked proposal gives its money back.** *(Approved by Vamsi on 2026-12-27.)* The list is then worked out again without it, because the money may pay for its prerequisite. If it does, the blocked one is next in line. When too little is left for it, the reason says that, and not that the prerequisite got nothing.
 
-**D-119. Time, modelled cash and verified cash are three fields.** *(Drafted by AI, pending Vamsi's review.)* They are never added. Nothing verified is shown as "not verified yet" and not as zero.
+**D-119. Time, modelled cash and verified cash are three fields.** *(Approved by Vamsi on 2026-12-27.)* They are never added. Nothing verified is shown as "not verified yet" and not as zero.
 
-**D-120. The Chief AI Officer recommends, the committee decides and the board hears appeals.** *(Drafted by AI, pending Vamsi's review.)* The benefits reviewer owns no benefit. An override makes a new version, and the place on the list stays visible.
+**D-120. The Chief AI Officer recommends, the committee decides and the board hears appeals.** *(Approved by Vamsi on 2026-12-27.)* The benefits reviewer owns no benefit. An override makes a new version, and the place on the list stays visible.
 
-**D-121. Only the price change that Stage 27 booked can be tried.** *(Drafted by AI, pending Vamsi's review.)* So this stage cannot invent a second one. The entry number travels with the figure.
+**D-121. Only the price change that Stage 27 booked can be tried.** *(Approved by Vamsi on 2026-12-27.)* So this stage cannot invent a second one. The entry number travels with the figure.
 
-**D-122. The pilot has its own money.** *(Drafted by AI, pending Vamsi's review.)* Its $5,500,000 is not part of the $50,000,000, and the two are never added.
+**D-122. The pilot has its own money.** *(Approved by Vamsi on 2026-12-27.)* Its $5,500,000 is not part of the $50,000,000, and the two are never added.
 
-**D-123. The demo has no invoice.** *(Drafted by AI, pending Vamsi's review.)* A made-up invoice would make a made-up saving look proven. The app can record one, and the tests do.
+**D-123. The demo has no invoice.** *(Approved by Vamsi on 2026-12-27.)* A made-up invoice would make a made-up saving look proven. The app can record one, and the tests do.
 
-**D-124. Expansion stops below half of the modelled cash.** *(Drafted by AI, pending Vamsi's review.)* Half is the author's choice. It leaves room for savings that arrive late.
+**D-124. Expansion stops below half of the modelled cash.** *(Approved by Vamsi on 2026-12-27.)* Half is the author's choice. It leaves room for savings that arrive late.
 
-**D-125. No return is shown when there are two.** *(Drafted by AI, pending Vamsi's review.)* If the flows change sign more than once, a yearly return is not unique. The app says that and shows the value at 10%.
+**D-125. No return is shown when there are two.** *(Approved by Vamsi on 2026-12-27.)* If the flows change sign more than once, a yearly return is not unique. The app says that and shows the value at 10%.
 
 ## About this public copy
 

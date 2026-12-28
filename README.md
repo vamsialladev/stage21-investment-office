@@ -3,7 +3,7 @@
 > Published copy of a private working repository: Stage 21, with the earlier modules it uses. The history of the working repository is not included.
 
 A company has $50,000,000 for AI projects. Then it has $35,000,000. This repository ranks 50 proposals with a published rule, gives each one a reason, and says what the rule itself costs. **30 proposals keep their
-money. Number 3 on the list loses, because it needs a platform that got none.** The recommendations were drafted by an AI assistant from a plan that the owner approved on 2026-12-25, and they are pending the owner's review.
+money. Number 3 on the list loses, because it needs a platform that got none.** The recommendations were drafted by an AI assistant from a plan that the owner approved on 2026-12-25, and were approved by Vamsi on 2026-12-27.
 
 This is an independent case study. Meridian Global Group is fictional. **The 50 proposals, their scores and every dollar are made up, and no saving is verified.** All roles are simulated. Nothing here is employment history.
 
@@ -32,7 +32,7 @@ The investment office app itself is a local demo. Two commands start it, with no
 | CI | eight jobs, once for each pull request and once for `main`: lint, tests and audit on Python 3.11 and 3.12, browser, Results Explorer, container, rebuild of the saved results, links, secret scan |
 | Status | prototype, built and tested on one computer. No independent person has reviewed it. All rights reserved: you may read and fork it on GitHub. See [`LICENSE`](LICENSE) |
 
-Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. The [decisions](docs/DECISIONS.md) say which ones I have reviewed.
+Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. The [decisions](docs/DECISIONS.md) say when I approved them.
 
 ## Problem
 

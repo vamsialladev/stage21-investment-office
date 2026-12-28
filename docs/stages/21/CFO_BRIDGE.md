@@ -2,7 +2,7 @@
 
 > Independent case study on a fictional company. All data is synthetic. The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.
 
-**Status: Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.**
+**Status: Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.**
 
 ## The hotel pilot
 
