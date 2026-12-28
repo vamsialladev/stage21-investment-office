@@ -9,7 +9,7 @@ This is an independent case study. Meridian Global Group is fictional. **The 50 
 
 **No AI model is called anywhere in this repository, and no money moves.** The rules are ordinary code, and [this is why](docs/stages/21/ARCHITECTURE.md#why-there-is-no-ai-model).
 
-**Demo video:** not published yet. To click through the steps yourself, use the [offline walkthrough](docs/stages/21/WALKTHROUGH.md).
+**Demo video:** [watch it on the case study page](https://vamsialla.com/projects/transformation-investment.html#demo) (AI-narrated, 2:31, with captions and a transcript). To click through the steps yourself, use the [offline walkthrough](docs/stages/21/WALKTHROUGH.md).
 
 **Live app:** not hosted. The app is a local demo, see [Run locally](#run-locally). The read-only [Results Explorer is live](https://stage21-investment-office-explorer.streamlit.app/) (free hosting: may take about 30 seconds to wake). It shows the saved results, and every headline figure has a Source button. Its code is in [`explorer/`](explorer/).
 The investment office app itself is a local demo. Two commands start it, with nothing to install. See [Run locally](#run-locally).
