@@ -72,4 +72,4 @@ def test_the_decisions_have_evidence_and_dissent(demo21_run):
     ds = load(demo21_run, "decisions")["records"]
     have = {e["evidence_id"] for e in load(demo21_run, "evidence")["records"]}
     assert len(ds) == 4 and all(set(d["evidence_ids"]) <= have and d["dissent"] and d["disclosure"] for d in ds)
-    assert all("pending the owner's review" in d["approval_status"] for d in ds)
+    assert all("Approved by Vamsi on 2026-12-27" in d["approval_status"] for d in ds)
